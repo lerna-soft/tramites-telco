@@ -10,9 +10,9 @@ const OPERADORES = {
     razonSocial: 'UNE EPM TELECOMUNICACIONES S.A. E.S.P.',
     nit: '900.092.385-9',
     canales: {
-      web: 'https://www.tigo.com.co/atencion-al-cliente/pqr',
-      app: 'App MiTigo',
-      linea: '*611',
+      web: 'https://www.tigo.com.co/pqr',
+      app: 'App Mi Tigo',
+      linea: 'WhatsApp 300 333 0000',
     },
   },
   claro: {
