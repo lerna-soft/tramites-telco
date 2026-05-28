@@ -29,6 +29,30 @@ usarla. Eso es lo que el producto resuelve.
 3. **Generación del documento** — redacta el PQR / solicitud a la medida, citando normas.
 4. **Ruteo + seguimiento** — indica dónde radicar, cuenta los plazos y escala (incluido el Silencio Administrativo Positivo y la Superintendencia) si el operador incumple.
 
+## La app (MVP funcional)
+
+En [`app/`](app/) hay un MVP funcional, **100% del lado del cliente** (sin build,
+sin backend, sin API keys), listo para abrir en el navegador o servir como sitio
+estático:
+
+```
+cd app && python3 -m http.server 8099   # luego abre http://localhost:8099
+```
+
+Implementa el flujo completo: diagnóstico guiado → motor de reglas (palancas) →
+cálculo de plazos (regla de 3 días hábiles y fecha de Silencio Administrativo
+Positivo, con festivos de Colombia) → generación del PQR a la medida (copiar /
+descargar / imprimir a PDF) → pasos de radicación y escalamiento.
+
+Estructura:
+- `app/index.html` — entrada.
+- `app/js/holidays.js` — días hábiles y festivos de Colombia.
+- `app/js/operators.js` — perfiles y canales por operador.
+- `app/js/rules.js` — motor de reglas (las palancas `R-XX`).
+- `app/js/templates.js` — generador del documento PQR.
+- `app/js/app.js` — wizard / controlador de la UI.
+- `app/css/styles.css` — estilos (móvil-first, accesible).
+
 ## Documentación
 
 | Documento | Contenido |
