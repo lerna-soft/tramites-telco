@@ -1,0 +1,10 @@
+# Casos reales con datos personales (PII) — nunca subir al repo
+casos/caso-rafael-tigo.md
+
+# Artefactos locales con posibles datos personales
+correo-producto.html
+
+# OS / editores
+.DS_Store
+*.swp
+node_modules/
