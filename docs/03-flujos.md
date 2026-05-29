@@ -9,8 +9,8 @@
 ```
 ┌─────────────┐   ┌──────────────┐   ┌───────────────┐   ┌────────────────┐
 │ DIAGNÓSTICO │ → │ MOTOR DE      │ → │ GENERA         │ → │ RUTEO +        │
-│ (preguntas  │   │ REGLAS        │   │ DOCUMENTO       │   │ SEGUIMIENTO    │
-│  + factura) │   │ (qué palancas)│   │ (PQR a medida) │   │ (plazos, SAP)  │
+│ (preguntas +│   │ REGLAS        │   │ DOCUMENTO       │   │ SEGUIMIENTO    │
+│ guía factura)│  │ (qué palancas)│   │ (dedicado/PQR) │   │ (plazos, SAP)  │
 └─────────────┘   └──────────────┘   └───────────────┘   └────────────────┘
 ```
 
@@ -18,8 +18,9 @@
    saber que "quiere cancelar"); la app lo clasifica en uno de los **trámites del
    catálogo** ([`06-catalogo-tramites.md`](06-catalogo-tramites.md)): terminación,
    compensación, cobros, suscripciones premium, portabilidad, saldo, IMEI robado,
-   acoso de cobranza, habeas data, visita fantasma, velocidad. Sube la factura →
-   autollenado de operador, contrato, servicio, valores y **fecha de corte**.
+   acoso de cobranza, habeas data, visita fantasma, velocidad. La app **guía al
+   usuario a leer su propia factura** (dónde está cada dato) para que él copie y
+   **valide** operador, contrato, valores y **fecha de corte** — sin lector automático.
 2. **Motor de reglas** — evalúa el caso y selecciona las palancas aplicables.
 3. **Generación** — arma el documento citando normas, en lenguaje claro, en PDF.
 4. **Ruteo** — canal exacto del operador + recordatorio de exigir el radicado/CUN.

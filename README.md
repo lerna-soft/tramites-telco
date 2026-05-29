@@ -1,8 +1,8 @@
-# Asistente de Trámites y Derechos Telco (Colombia)
+# Trámites Telco — Asistente de Trámites y Derechos Telco (Colombia)
 
-> Proyecto de **Lerna Soft**. Estado: **ideación / documentación** (2026-05).
-> Nombre de marca por definir (`PQRea` · `Mis Derechos Telco` · `Libre` · `Dejen de Fregar` · `Cancelado`).
-> *(Antes "Retiro Telco" — el alcance se amplió: el retiro es solo uno de los trámites.)*
+> Proyecto de **Lerna Soft**. Estado: **documentación + MVP funcional** (2026-05).
+> Nombre: **Trámites Telco**. *(Antes "Retiro Telco" — el alcance se amplió: el
+> retiro es solo uno de los trámites.)*
 
 ## Qué es
 
@@ -44,7 +44,8 @@ usarla. Eso es lo que el producto resuelve.
 ## Cómo funciona (4 pasos)
 
 1. **Diagnóstico guiado** — el usuario cuenta qué le pasó; la app lo clasifica en
-   un trámite del catálogo. Lee la factura (foto/PDF) y autollena.
+   un trámite del catálogo. **Te guía a leer tu propia factura** (dónde está cada
+   dato) para que tú la copies y valides — sin lectores automáticos.
 2. **Motor de reglas** — decide qué *palancas legales* aplican al caso.
 3. **Generación del documento** — redacta el PQR / solicitud a la medida, citando normas.
 4. **Ruteo + seguimiento** — indica dónde radicar, cuenta los plazos y escala (incluido el Silencio Administrativo Positivo y la Superintendencia) si el operador incumple.

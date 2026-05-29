@@ -49,8 +49,9 @@ no es integración técnica, es guía + documentos + seguimiento.)
 ## Qué es el producto
 Una **webapp asistente** que convierte un derecho confuso en 4 pasos:
 
-1. **Diagnóstico guiado** — 4-6 preguntas (operador, servicio, fallas, fecha de
-   corte). Puede leer la factura (foto/PDF) y autollenar datos.
+1. **Diagnóstico guiado** — pocas preguntas (qué pasó, operador, servicio). En vez
+   de un lector automático, **guía a la persona a leer su propia factura** y
+   validar lo que le cobran (más confiable y respeta su control sobre sus datos).
 2. **Generación del documento** — redacta el **PQR/solicitud a la medida**,
    citando las normas correctas, con la estrategia ganadora del caso (núcleo de
    IA). Listo para copiar y radicar.

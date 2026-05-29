@@ -7,19 +7,19 @@
 ```
 ┌──────────────────────────────────────────────────────────┐
 │  FRONTEND (web app estática, móvil-first)                 │
-│  - Diagnóstico guiado / lector de factura                 │
+│  - Diagnóstico guiado + guía para leer tu factura         │
 │  - "Mis casos", cronómetros, biblioteca de derechos       │
 └───────────────┬──────────────────────────────────────────┘
                 │
      ┌──────────┴───────────┐
      ▼                      ▼
 ┌─────────────┐     ┌──────────────────────┐
-│ MOTOR DE     │     │ IA (Claude)           │
-│ REGLAS       │     │ - lee factura (visión)│
-│ (datos JSON  │     │ - elige palancas      │
-│  por operador│     │ - redacta documentos  │
-│  y caso)     │     └──────────────────────┘
-└─────────────┘
+│ MOTOR DE     │     │ IA (Claude) — opcional│
+│ REGLAS       │     │ - refina redacción    │
+│ (datos JSON  │     │ - explica en claro    │
+│  por operador│     │ (NO lee la factura:   │
+│  y caso)     │     │  lo hace el usuario)  │
+└─────────────┘     └──────────────────────┘
      │
      ▼
 ┌──────────────────────────────────────────┐
