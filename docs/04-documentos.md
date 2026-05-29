@@ -113,4 +113,5 @@ FECHA_CORTE, VALOR_FACTURA, CUN_RETIRO, CUN_PQR, FECHA_RADICADO, TELEFONO,
 CORREO, CIUDAD, FECHA, MESES_FALLA, RADICADO_VISITA, PRETENSION, IMEI,
 NUMERO_DENUNCIA, SALDO_DESCONTADO, OPERADOR_DESTINO`.
 
-La mayoría se autollenan leyendo la **factura**.
+La mayoría los toma el usuario de su **factura**, guiado por la app sobre dónde
+está cada dato (no hay lector automático; la persona los copia y valida).

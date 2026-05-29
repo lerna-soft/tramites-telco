@@ -47,9 +47,12 @@ hacer en cada uno.
 
 ## 6. Funcionalidades completas
 ### 6.1 Diagnóstico guiado
-Asistente de 4–6 preguntas (qué quieres, operador, servicio, qué pasó). Lector de
-factura (foto/PDF) que extrae titular, contrato, valores, fecha de corte. Calcula
-plazos automáticamente.
+Asistente de pocas preguntas (qué te pasó, operador, servicio). Clasifica el caso
+en un trámite del catálogo. **No usa lector automático de factura**: en su lugar
+**guía al usuario a leer su propia factura** (dónde está cada dato: titular,
+contrato, referente de pago, fecha de corte, valores, NIT) para que él los copie
+y, sobre todo, **valide** lo que le cobran. Calcula los plazos automáticamente con
+las fechas que la persona ingresa.
 ### 6.2 Motor de conocimiento (corazón)
 Base de reglas legal-operativa por operador que decide qué palancas aplican
 (sección 7).
@@ -113,21 +116,22 @@ Texto grande, lectura en voz alta, lenguaje sencillo, flujo "paso a paso", modo
 "lo hago por un familiar".
 
 ## 12. Roadmap por fases
-- **MVP:** los trámites que **solo necesitan PQR + reloj** (donde la fricción es
-  pura redacción/seguimiento): **T-01 terminación, T-02 compensación, T-03 cobros,
-  T-04 suscripciones premium, T-10 visita fantasma**, con el núcleo transversal
-  **T-00 PQR/SAP**. Lector de factura, generador de PQR, cronómetro de 15 días y
-  fecha SAP. Empezar por el caso de Rafael (Tigo).
-- **v1:** todos los trámites del catálogo (incluye **T-05 portabilidad, T-06
-  saldo, T-07 IMEI, T-08 acoso, T-09 habeas data, T-11 velocidad**), 3 operadores,
-  SAP automático, expediente de pruebas, escalamiento a SIC.
+- **MVP (✅ construido):** los **9 trámites del catálogo** en la app (cancelar,
+  falla, cobros, premium, portabilidad, saldo, IMEI, acoso, habeas data), con
+  **plantilla de documento dedicada por trámite**, guía para leer la factura,
+  cronómetro de 15 días hábiles y fecha SAP, y ruteo por operador. Caso semilla:
+  Rafael (Tigo) — documental.
+- **v1:** lectura en voz alta y refinamiento de accesibilidad, expediente de
+  pruebas adjuntable, "Mis casos" (varios trámites/familiares), escalamiento
+  asistido a SIC Facilita/queja, más operadores y precedentes.
 - **v2:** representación con poder digital, otros sectores (gimnasios,
   suscripciones, servicios públicos), versión para entidades de consumidor.
 
-> Criterio de priorización del MVP: el usuario eligió **alcance integral** y, como
-> "todas las compañías son problemáticas con los PQR", se prioriza **todo lo que
-> se resuelve con un PQR bien hecho + el reloj del SAP**. Los trámites que dependen
-> de procesos externos (portabilidad, IMEI) entran en v1.
+> Criterio del MVP: el usuario eligió **alcance integral** y, como "todas las
+> compañías son problemáticas con los PQR", se priorizó **todo lo que se resuelve
+> con un PQR/solicitud bien hecho + el reloj del SAP**. **Sin lector automático de
+> factura** (decisión de producto): la app enseña al usuario a leer y validar su
+> propia factura.
 
 ## 13. Métricas de éxito (impacto, no plata)
 - Trámites resueltos a favor del usuario.
