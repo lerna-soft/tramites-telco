@@ -14,8 +14,12 @@
 └─────────────┘   └──────────────┘   └───────────────┘   └────────────────┘
 ```
 
-1. **Diagnóstico** — "¿Qué necesitas?" (cancelar / cobro / falla / portar). Sube
-   la factura → autollenado de operador, contrato, servicio, valores y **fecha de corte**.
+1. **Diagnóstico** — "¿Qué te pasó?" El usuario describe el problema (no tiene que
+   saber que "quiere cancelar"); la app lo clasifica en uno de los **trámites del
+   catálogo** ([`06-catalogo-tramites.md`](06-catalogo-tramites.md)): terminación,
+   compensación, cobros, suscripciones premium, portabilidad, saldo, IMEI robado,
+   acoso de cobranza, habeas data, visita fantasma, velocidad. Sube la factura →
+   autollenado de operador, contrato, servicio, valores y **fecha de corte**.
 2. **Motor de reglas** — evalúa el caso y selecciona las palancas aplicables.
 3. **Generación** — arma el documento citando normas, en lenguaje claro, en PDF.
 4. **Ruteo** — canal exacto del operador + recordatorio de exigir el radicado/CUN.
@@ -98,6 +102,50 @@ Si no resuelven → queja a la SIC (R-33) — aquí el video es demoledor
 Terminación (Flujo 1) + activa derecho de portabilidad (conservar número)
    ▼
 Guía el proceso de portación (gratis, plazos cortos; el operador no puede dilatar)
+```
+
+---
+
+## Flujo 7 — "Me cobran mensajes/contenidos que no pedí" (premium)
+
+```
+Identifica el cobro (factura/saldo) → R-50
+   ▼
+Pasos para cancelar YA: responder CANCELAR / SALIR al SMS
+   ▼
+Inscribe en el Registro Nacional de Excluidos (RNE) — R-51
+   ▼
+Genera reclamo de reversión + devolución del saldo descontado (D-11)
+   ▼
+Cronómetro 15 días → SAP (R-30); si persiste → queja SIC (R-33)
+```
+
+---
+
+## Flujo 8 — "Me robaron / perdí el celular" (IMEI)
+
+```
+¿Robo/pérdida o bloqueo erróneo de MI equipo?
+   ├─ Robo/pérdida ──► reportar IMEI a base negativa; si sin actividad en red,
+   │                    radicar ante CRC denuncia + IMEI (R-70 → D-13)
+   └─ Bloqueo erróneo ► solicitud de exclusión con prueba de propiedad (R-71 → D-13)
+   ▼
+Evidencia: denuncia Fiscalía con IMEI, factura/caja del equipo
+```
+
+---
+
+## Flujo 9 — "No dejan de llamar/escribir" (acoso de cobranza)
+
+```
+Registra llamadas/horas y mensajes
+   ▼
+¿Fuera de horario (Ley 2300) o reiterados o a referencias? → R-27
+   ▼
+Genera solicitud de cese de contacto + exclusión de bases (D-14)
+   │   (si la deuda está en disputa, enlaza R-40: no reporte a centrales)
+   ▼
+Si persiste → queja SIC (R-33)
 ```
 
 ---

@@ -1,13 +1,21 @@
-# Idea de producto — Asistente de retiro de servicios de telco (Colombia)
+# Idea de producto — Asistente de trámites y derechos telco (Colombia)
 
-*Documento para presentar a socio. Borrador 2026-05-28.*
+*Documento para presentar a socio. Borrador 2026-05-28 · ampliado 2026-05-29.*
+
+> **Reencuadre:** nació como "asistente de retiro", pero el problema real es más
+> amplio. La salida es solo **uno** de los trámites en los que las telco ponen
+> fricción. El producto cubre **~12 trámites** (compensación, cobros indebidos,
+> suscripciones premium no pedidas, portabilidad, saldo, IMEI robado, acoso de
+> cobranza, habeas data…), todos unidos por el mismo motor: **PQR + Silencio
+> Administrativo Positivo**. Ver `docs/06-catalogo-tramites.md`.
 
 ## El problema (en una frase)
 En Colombia **tomar** un servicio de telecomunicaciones toma 5 minutos, pero
-**salirse** puede tomar semanas: llamadas eternas, áreas de retención que
-disuaden, visitas técnicas que nunca llegan, cobros de meses que no se usaron
-y, al final, tocar escalar a la Superintendencia. El usuario tiene la razón
-legal, pero no sabe cómo ejercerla.
+**cualquier trámite después** (salirse, reclamar, objetar un cobro, frenar una
+suscripción que nunca pediste) puede tomar semanas: llamadas eternas, áreas de
+retención que disuaden, visitas técnicas que nunca llegan, cobros de meses que no
+se usaron y, al final, tocar escalar a la Superintendencia. El usuario tiene la
+razón legal, pero no sabe cómo ejercerla.
 
 ## La prueba (caso real, hoy)
 Una pareja mayor en Cali, cliente de Tigo (paquete hogar de $171.192/mes):

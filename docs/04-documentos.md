@@ -80,11 +80,37 @@ fantasma), expediente de pruebas adjunto.
 **Incluye:** prohibición de reportar deuda en disputa y/o solicitud de supresión
 de datos al terminar el contrato.
 
+## D-11 · Cancelación de suscripción premium + reversión de saldo
+**Reglas:** R-50, R-51.
+**Incluye:** identificación de la suscripción/cobro no consentido, solicitud de
+**cancelación inmediata**, **reversión del cobro y devolución del saldo**
+descontado, e inscripción al **Registro Nacional de Excluidos (RNE)**. Recuerda
+los pasos por SMS (*CANCELAR*/*SALIR*).
+
+## D-12 · Solicitud de portabilidad / no dilación
+**Reglas:** R-60.
+**Incluye:** solicitud de portación conservando el número, recordando que es
+gratis, en ≤3 días hábiles, **sin exigir estar al día en pagos**; si ya la
+dilataron, queja por obstrucción (citando Res. CRC 7151/2023).
+
+## D-13 · Solicitud de bloqueo / desbloqueo de IMEI
+**Reglas:** R-70, R-71.
+**Incluye:** IMEI del equipo, número de denuncia ante Fiscalía, solicitud de
+inclusión en la base negativa (robo/pérdida) o de **exclusión** con prueba de
+propiedad (bloqueo erróneo del dueño real).
+
+## D-14 · Solicitud de cese de contacto y exclusión de bases (Ley 2300)
+**Reglas:** R-27, R-51, (R-40 si la deuda está en disputa).
+**Incluye:** exigencia de respetar horarios de cobranza, cese del contacto
+reiterado/fuera de horario, no contactar referencias, y **supresión del número
+de las bases de datos** de la empresa y sus gestores de cobranza.
+
 ---
 
 ## Datos que alimentan las plantillas (del diagnóstico)
 `NOMBRE, CEDULA, OPERADOR, CONTRATO, REFERENTE_PAGO, SERVICIO, DIRECCION,
 FECHA_CORTE, VALOR_FACTURA, CUN_RETIRO, CUN_PQR, FECHA_RADICADO, TELEFONO,
-CORREO, CIUDAD, FECHA, MESES_FALLA, RADICADO_VISITA, PRETENSION`.
+CORREO, CIUDAD, FECHA, MESES_FALLA, RADICADO_VISITA, PRETENSION, IMEI,
+NUMERO_DENUNCIA, SALDO_DESCONTADO, OPERADOR_DESTINO`.
 
 La mayoría se autollenan leyendo la **factura**.
