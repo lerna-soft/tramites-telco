@@ -130,6 +130,14 @@ explicacion_clara: # cómo se lo decimos al usuario, sin jerga
 - **Derecho:** no pagar lo improcedente.
 - **Evidencia:** comprobante de devolución.
 
+### R-27 · Acoso de cobranza / contacto fuera de horario
+- **Disparador:** llamadas o mensajes de cobranza/publicidad reiterados o fuera de horario.
+- **Derecho:** cobranza solo **L–V 7am–7pm y sáb 8am–3pm** (nunca domingos/festivos); no contactar referencias; un contacto efectivo limita el resto de la semana; derecho a exigir el cese y la salida de bases de datos.
+- **Norma:** **Ley 2300/2023** ("Dejen de Fregar").
+- **Genera:** solicitud de cese de contacto y exclusión de bases (D-14); enlaza R-40 si la deuda está en disputa.
+- **Evidencia:** registro de llamadas con hora, capturas de mensajes.
+- **Explicación clara:** "No te pueden llamar a cualquier hora ni todos los días, y menos domingos o festivos. Puedes exigir que paren y que te saquen de sus listas."
+
 ---
 
 ## D. Escalamiento
@@ -171,6 +179,61 @@ explicacion_clara: # cómo se lo decimos al usuario, sin jerga
 - **Disparador:** contrato terminado.
 - **Derecho:** solicitar supresión de datos personales.
 - **Genera:** solicitud de supresión.
+
+---
+
+## F. Contenidos y suscripciones premium
+
+### R-50 · Suscripción premium no consentida / reversión
+- **Disparador:** cobros o descuentos de saldo por contenidos (trivias, horóscopos, juegos) que el usuario no solicitó.
+- **Derecho:** la suscripción requiere **opt-in expreso** (confirmar con *ACEPTO* vía SMS gratuito); sin él, derecho a **cancelar** y a la **reversión del cobro / devolución del saldo** descontado.
+- **Norma:** Régimen de Protección (Res. CRC 5050/2016); supervisión SIC.
+- **Genera:** pasos de cancelación (*CANCELAR*/*SALIR*) + reclamo de reversión y devolución (D-11).
+- **Evidencia:** factura/historial de saldo con los descuentos, SMS recibidos.
+- **Explicación clara:** "Si te cobran por mensajes o 'contenidos' que nunca pediste, puedes cancelarlos y exigir que te devuelvan lo que te descontaron."
+
+### R-51 · Bloqueo de SMS comerciales (RNE)
+- **Disparador:** el usuario no quiere recibir SMS comerciales/publicitarios.
+- **Derecho:** inscribirse gratis en el **Registro Nacional de Excluidos (RNE)**.
+- **Genera:** instrucción de inscripción al RNE + cese de envíos.
+- **Explicación clara:** "Puedes registrar tu número gratis para que dejen de mandarte publicidad por mensaje."
+
+---
+
+## G. Portabilidad y planes
+
+### R-60 · Portabilidad numérica sin dilación
+- **Disparador:** el usuario quiere cambiar de operador conservando su número.
+- **Derecho:** portación **gratis**, **≤3 días hábiles** (normal 24 h), 100% digital; el operador **NO puede exigir estar al día en pagos** ni negarse o dilatar.
+- **Norma:** **Res. CRC 7151/2023**.
+- **Genera:** guía del proceso; si lo dilatan, solicitud/queja de portabilidad (D-12).
+- **Evidencia:** validación de identidad del titular (obligatoria en prepago).
+- **Explicación clara:** "Puedes llevarte tu número a otro operador gratis y rápido, aunque debas plata: no te lo pueden impedir por eso."
+
+### R-61 · Vigencia de recargas y traslado de saldo
+- **Disparador:** "se venció el saldo" o se perdió al migrar prepago↔pospago.
+- **Derecho:** recarga con vigencia **mínima de 60 días**; el **saldo monetario se recupera** recargando dentro de los 30 días siguientes al vencimiento; al migrar prepago→pospago **el saldo se transfiere**.
+- **Norma:** condiciones de prepago del régimen (Res. CRC 5050/2016).
+- **Genera:** reclamo de restitución de saldo.
+- **Evidencia:** historial de recargas/saldo.
+
+---
+
+## H. Equipo robado o perdido (IMEI)
+
+### R-70 · Bloqueo por hurto/pérdida
+- **Disparador:** robaron o se perdió el equipo.
+- **Derecho:** reportar el **IMEI** para bloqueo en la **base negativa**; si el equipo no había tenido actividad en red, radicar ante la CRC la denuncia con el IMEI.
+- **Norma:** Cap. 7, Título II de Res. CRC 5050/2016 (Ley 1453/2011 art. 106 + Res. CRC 3128/2011).
+- **Genera:** solicitud de bloqueo (D-13).
+- **Evidencia:** denuncia ante Fiscalía con el IMEI.
+
+### R-71 · Desbloqueo por reporte erróneo (dueño real bloqueado)
+- **Disparador:** bloquearon el equipo del usuario por un reporte de un tercero.
+- **Derecho:** exclusión de la base negativa; solo el verdadero dueño que prueba propiedad puede pedir el desbloqueo.
+- **Norma:** Cap. 7, Título II de Res. CRC 5050/2016.
+- **Genera:** solicitud de exclusión de la base negativa con prueba de propiedad.
+- **Evidencia:** factura/caja del equipo (IMEI), denuncia.
 
 ---
 

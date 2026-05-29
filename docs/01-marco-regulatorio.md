@@ -21,13 +21,19 @@ de apelación ante la SIC** y/o **SIC Facilita** → en última instancia, vía 
 |---|---|
 | **Ley 1341 de 2009** | Marco general del sector TIC. Consagra los derechos de los usuarios y el **Silencio Administrativo Positivo (SAP)** cuando el operador no responde el PQR a tiempo. |
 | **Ley 1266 de 2008** (Habeas Data) | Protección de datos en centrales de riesgo. Prohíbe reportar negativamente una **deuda en disputa**. |
-| **Ley 2300 de 2023** | Protección frente a contactos no deseados; reforzó el derecho a una salida fácil y el control del usuario sobre su relación con el operador. |
-| **Resolución CRC 5111 de 2017** | Régimen de Protección de los Derechos de los Usuarios de Servicios de Comunicaciones (compiló y reemplazó normas previas). Núcleo de derechos: terminación, PQR, compensación, portabilidad. |
-| **Resolución CRC 7356 de 2024** | Ajuste al régimen y a los modelos de contrato (vigente desde su publicación en abril de 2024, alineada con la Ley 2300 de 2023). Clave: la **cancelación por canales digitales debe ser tan fácil como un aumento de plan**. |
+| **Ley 1453 de 2011** (art. 106) | Origen del control de hurto de celulares: bloqueo de equipos por **IMEI** (bases positiva y negativa). |
+| **Ley 2300 de 2023** ("Dejen de Fregar") | Protección frente a contactos no deseados y acoso de cobranza: **horarios** (L–V 7am–7pm, sáb 8am–3pm, nunca domingos/festivos), no contactar referencias, derecho a salir de las bases de datos. Vigente desde el 10-oct-2023. |
+| **Resolución CRC 5050 de 2016** | **Compilación única** de la regulación de la CRC. El **Régimen de Protección de los Derechos de los Usuarios** vive en su **Título II** (terminación, PQR/SAP, compensación, portabilidad, prepago, contenidos premium). **Es la fuente viva: leer de aquí, no de números sueltos.** El control de IMEI/hurto está en su **Cap. 7, Título II**. |
+| **Resolución CRC 5111 de 2017** | Modificó el Régimen de Protección (integrada a la compilación 5050). |
+| **Resolución CRC 7356 de 2024** | Último ajuste al régimen y a los modelos de contrato (vigente desde abril de 2024, alineada con la Ley 2300/2023). Clave: la **cancelación por canales digitales debe ser tan fácil como un aumento de plan**. |
 | **Resolución CRC 4625 de 2014** | Regla operativa de los **3 días hábiles** de antelación al corte para que la terminación aplique en el ciclo en curso. |
+| **Resolución CRC 4444 de 2014** | **Prohíbe las cláusulas de permanencia mínima en móvil** (contratos desde 1-jul-2014); el servicio y la compra del equipo van en contratos separados. |
+| **Resolución CRC 7151 de 2023** | Simplifica la **portabilidad numérica móvil**: gratis, ≤3 días hábiles (normal 24 h), 100% digital, **sin exigir estar al día en pagos**. |
+| **Resolución CRC 3128 de 2011** | Base del régimen de **bloqueo de IMEI** por hurto/pérdida (hoy compilado en el Cap. 7, Título II de la 5050). |
 
-> ⚠️ Estas normas se actualizan. La CRC mantiene una **compilación** que va
-> integrando las modificaciones; la app debe leer de ahí, no de números sueltos.
+> ⚠️ Estas normas se actualizan. La CRC mantiene la **compilación 5050/2016** que
+> va integrando las modificaciones; la app debe leer de ahí. Verificar siempre
+> contra el **normograma oficial**: https://normograma.crcom.gov.co
 
 ## 3. Derechos del usuario (lo que el producto explota)
 
@@ -83,10 +89,47 @@ de apelación ante la SIC** y/o **SIC Facilita** → en última instancia, vía 
 - Derecho a conservar el número al cambiar de operador, **gratis** y en plazos cortos.
 - El operador que se deja **no puede negarse ni dilatar**.
 
+### 3.6.1 Portabilidad numérica (detalle Res. CRC 7151 de 2023)
+- **Gratis**, en **≤ 3 días hábiles** (normalmente 24 h), **100% digital**.
+- El operador **NO puede exigir estar al día en pagos** para portar, ni negarse o
+  dilatar. En prepago, validación de identidad obligatoria.
+- ⚠️ Al portar **se pierde el saldo prepago** y los paquetes activos del operador
+  anterior → la app recuerda consumirlos y desactivar suscripciones antes.
+
 ### 3.7 Habeas Data (Ley 1266 de 2008)
 - **Prohibido reportar a centrales de riesgo** una deuda que está **en disputa**
   (PQR en curso).
 - Derecho a solicitar la **supresión de datos** al terminar la relación.
+
+### 3.8 Contenidos y suscripciones premium (SMS de pago)
+- Una suscripción a contenidos requiere **consentimiento expreso (opt-in)**: el
+  proveedor debe enviar antes un SMS gratuito y el usuario **confirma con "ACEPTO"**.
+- El usuario puede **cancelar** respondiendo **"CANCELAR" / "SALIR"**.
+- Si siguen cobrando o descontando saldo → derecho a **reversión del cobro y
+  devolución del saldo**, reclamable al operador y escalable a la **SIC**.
+- **Registro Nacional de Excluidos (RNE):** inscripción gratuita para no recibir
+  SMS comerciales/publicitarios.
+
+### 3.9 Equipo robado o perdido (bloqueo de IMEI)
+- Se reporta el **IMEI** para bloqueo en la **base negativa**; si el equipo no
+  había tenido actividad en red, se radica ante la CRC la **denuncia con el IMEI**.
+- El **desbloqueo** solo lo puede pedir **quien hizo el reporte** (protege al dueño
+  real); si bloquearon el equipo del verdadero dueño por un reporte ajeno, este
+  puede pedir la **exclusión** probando propiedad.
+- Base: **Ley 1453/2011** art. 106 + **Res. CRC 3128/2011**, hoy en el **Cap. 7,
+  Título II de la Res. CRC 5050/2016**.
+
+### 3.10 Acoso de cobranza y contacto no deseado (Ley 2300 de 2023)
+- Cobranza solo **L–V 7am–7pm y sáb 8am–3pm**; **nunca domingos ni festivos**.
+- No pueden **contactar a referencias** ni hacer visitas al domicilio/trabajo.
+- Un **contacto efectivo** limita el resto de contactos de esa semana.
+- Derecho a **rechazar** llamadas comerciales y exigir **salir de las bases de datos**.
+
+### 3.11 Prepago: vigencia de recargas y saldo
+- Una recarga tiene **vigencia mínima de 60 días**.
+- El **saldo monetario no consumido se recupera** si se recarga dentro de los **30
+  días** siguientes al vencimiento.
+- Al **migrar prepago → pospago**, el saldo no consumido **se transfiere** al plan.
 
 ## 4. Deberes y prohibiciones del operador (lista de "voltea-jugadas")
 

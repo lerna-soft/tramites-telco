@@ -1,19 +1,23 @@
-# Especificación de producto — Asistente de Retiro y Reclamos Telco (Colombia)
+# Especificación de producto — Asistente de Trámites y Derechos Telco (Colombia)
 
-*Borrador 2026-05-28. Nota: el negocio NO está orientado a la plata; el norte es
-el IMPACTO — que cualquier colombiano pueda ejercer sus derechos frente a las
-telco sin fricción. Eso permite que sea gratis/abierto y enfocado 100% en el
-usuario.*
+*Borrador 2026-05-28 · reencuadrado 2026-05-29 (de "retiro" a asistente integral
+de trámites). Nota: el negocio NO está orientado a la plata; el norte es el
+IMPACTO — que cualquier colombiano pueda ejercer sus derechos frente a las telco
+sin fricción. Eso permite que sea gratis/abierto y enfocado 100% en el usuario.*
 
 ## 1. Visión
-Que salirse o reclamarle a una empresa de telecomunicaciones en Colombia sea tan
-fácil como contratar. La ley ya le da la razón al usuario; el producto pone ese
-conocimiento en manos de cualquiera, gratis y en lenguaje claro.
+Que **resolver cualquier problema** con una empresa de telecomunicaciones en
+Colombia sea tan fácil como contratar: cancelar, reclamar compensación, objetar
+cobros, frenar suscripciones que no pediste, portar tu número, bloquear un equipo
+robado o parar el acoso de cobranza. La ley ya le da la razón al usuario; el
+producto pone ese conocimiento en manos de cualquiera, gratis y en lenguaje claro.
 
 ## 2. Misión
 Convertir un derecho confuso en 3 clics y un documento listo para radicar, y
 acompañar al usuario hasta que gane — sin abogados, sin filas, sin llamadas
-eternas.
+eternas. El usuario cuenta qué le pasó; la app sabe **cuál de los ~12 trámites**
+aplica (ver [`docs/06-catalogo-tramites.md`](docs/06-catalogo-tramites.md)) y qué
+hacer en cada uno.
 
 ## 3. El problema
 - Contratar toma 5 minutos; cancelar puede tomar semanas.
@@ -109,12 +113,21 @@ Texto grande, lectura en voz alta, lenguaje sencillo, flujo "paso a paso", modo
 "lo hago por un familiar".
 
 ## 12. Roadmap por fases
-- **MVP:** 1 operador (Tigo), 1 flujo (fallas + terminación + objeción), lector de
-  factura, generador de PQR, cronómetro de 15 días. ~20 casos reales (empezar por
-  Rafael).
-- **v1:** 3 operadores, todos los flujos, SAP automático, expediente, escalamiento SIC.
-- **v2:** portabilidad asistida, representación con poder digital, otros sectores
-  (gimnasios, suscripciones, servicios públicos), versión para entidades de consumidor.
+- **MVP:** los trámites que **solo necesitan PQR + reloj** (donde la fricción es
+  pura redacción/seguimiento): **T-01 terminación, T-02 compensación, T-03 cobros,
+  T-04 suscripciones premium, T-10 visita fantasma**, con el núcleo transversal
+  **T-00 PQR/SAP**. Lector de factura, generador de PQR, cronómetro de 15 días y
+  fecha SAP. Empezar por el caso de Rafael (Tigo).
+- **v1:** todos los trámites del catálogo (incluye **T-05 portabilidad, T-06
+  saldo, T-07 IMEI, T-08 acoso, T-09 habeas data, T-11 velocidad**), 3 operadores,
+  SAP automático, expediente de pruebas, escalamiento a SIC.
+- **v2:** representación con poder digital, otros sectores (gimnasios,
+  suscripciones, servicios públicos), versión para entidades de consumidor.
+
+> Criterio de priorización del MVP: el usuario eligió **alcance integral** y, como
+> "todas las compañías son problemáticas con los PQR", se prioriza **todo lo que
+> se resuelve con un PQR bien hecho + el reloj del SAP**. Los trámites que dependen
+> de procesos externos (portabilidad, IMEI) entran en v1.
 
 ## 13. Métricas de éxito (impacto, no plata)
 - Trámites resueltos a favor del usuario.
